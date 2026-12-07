@@ -1,0 +1,6 @@
+{
+  "appId": "com.keuangan.keluarga",
+  "appName": "Keuangan Keluarga",
+  "webDir": "www",
+  "android": { "allowMixedContent": false }
+}
